@@ -1,16 +1,23 @@
-## Hi there 👋
+## 👋 Hi there, I am David and I am Bittensor Miner.
 
-<!--
-**akira-taodev73/akira-taodev73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+<table align="center">
+  <tr>
+    <td align="center" width="128">
+        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="128" height="128" />
+      <br>Python
+    </td>
+    <td align="center" width="128">
+        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt=", C++" width="128" height="128" />
+      <br>C++
+    </td>
+    <td align="center" width="128">
+        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt=", C#" width="128" height="128" />
+      <br>C#
+    </td>
+    <td align="center" width="128">
+        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt=", GitHub" width="128" height="128" />
+      <br>Github
+    </td>
+  </tr>
+</table>
